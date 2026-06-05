@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>INICIO</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <style>
+        body {
+            background-color: #0b0c10;
+            color: #c5c6c7;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        .tooltip-nav {
+            background-color: #1f2833;
+            border-bottom: 2px solid #66fcf1;
+        }
+
+        .hero-legends {
+            background: linear-gradient(rgba(11, 12, 16, 0.8), rgba(11, 12, 16, 0.95)), url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=1200&auto=format&fit=crop') no-repeat center center;
+            background-size: cover;
+            padding: 120px 0;
+            border-bottom: 1px solid #1f2833;
+        }
+
+        .text-gold {
+            color: #f1c40f;
+            text-shadow: 0px 2px 4px rgba(0, 0, 0, 0.8);
+        }
+
+        .legend-card {
+            background-color: #1f2833;
+            border: 1px solid #45f3ff;
+            transition: all 0.3s ease;
+        }
+        .legend-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 20px rgba(69, 243, 255, 0.2);
+            border-color: #f1c40f;
+        }
+
+        .btn-outline-gold {
+            color: #f1c40f;
+            border-color: #f1c40f;
+        }
+        .btn-outline-gold:hover {
+            background-color: #f1c40f;
+            color: #0b0c10;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="tooltip-nav py-3 text-center">
+        <div class="container d-flex flex-wrap justify-content-center gap-2">
+            
+            <a href="index.html" class="btn btn-info fw-bold text-dark" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Estás en el Inicio">
+                INICIO
+            </a>
+
+            <a href="grupos.html" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Ver los grupos históricos">
+                GRUPOS
+            </a>
+
+            <a href="historia.html" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="La cronología del fútbol mundial">
+                HISTORIA
+            </a>
+
+            <a href="Pelé.html" class="btn btn-dark border-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="O Rei del Fútbol 🇧🇷">
+                PELÉ
+            </a>
+
+            <a href="Maradorna.html" class="btn btn-dark border-warning" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="El Diego de la gente 🇦🇷">
+                MARADONA
+            </a>
+
+            <a href="mejores jugadores.html" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="El top de leyendas de todos los tiempos">
+                MEJORES JUGADORES
+            </a>
+
+            <a href="momentosiconicos.html" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="bottom" data-bs-title="Goles y jugadas inolvidables">
+                MOMENTOS ICÓNICOS
+            </a>
+
+        </div>
+    </div>
+
+    <header class="hero-legends text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold text-gold mb-3">MENU HISTORICO</h1>
+            <p class="lead text-light mb-4 fs-4">Pagina centrada en la historia de los mundiales y en sus estadisticas</p>
+            <a href="momentosiconicos.html" class="btn btn-warning btn-lg px-4 gap-3 fw-bold">Explorar Momentos Épicos</a>
+        </div>
+    </header>
+
+    <main class="container my-5">
+        <h2 class="text-center mb-5 fw-bold text-light">Grandes Ejes del Proyecto</h2>
+        
+        <div class="row g-4 text-center">
+            
+            <!-- Tarjeta Pelé -->
+            <div class="col-md-4">
+                <div class="card h-100 legend-card text-light shadow-sm">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <h3 class="card-title text-gold fw-bold mb-3">Pelé</h3>
+                            <p class="card-text text-secondary">Explora la vida de 'O Rei', el único futbolista en la historia capaz de levantar tres copas mundiales y maravillar al siglo XX.</p>
+                        </div>
+                        <a href="Pelé.html" class="btn btn-outline-gold w-100 mt-4">Ver Biografía</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 legend-card text-light shadow-sm">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <h3 class="card-title text-gold fw-bold mb-3">Maradona</h3>
+                            <p class="card-text text-secondary">El genio indomable de Argentina. Revive su historia, la hazaña mítica de 1986 y su legado inmortal en Nápoles.</p>
+                        </div>
+                        <a href="Maradora.html" class="btn btn-outline-gold w-100 mt-4">Ver Biografía</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-4">
+                <div class="card h-100 legend-card text-light shadow-sm">
+                    <div class="card-body p-4 d-flex flex-column justify-content-between">
+                        <div>
+                            <h3 class="card-title text-gold fw-bold mb-3">Momentos Inolvidables</h3>
+                            <p class="card-text text-secondary">Desde 'La Mano de Dios' hasta las voleas imposibles en las finales. Las jugadas que congelaron el tiempo.</p>
+                        </div>
+                        <a href="momentosiconicos.html" class="btn btn-outline-gold w-100 mt-4">Recordar Jugadas</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]')
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl))
+    </script>
+</body>
+</html>
